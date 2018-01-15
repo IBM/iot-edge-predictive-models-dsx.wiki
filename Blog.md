@@ -10,8 +10,8 @@ Edge communication using Predictive and Change Point models in Watson IoT and IB
 It specifically focusse on  
 1.	Sending Decisions based on Analytics insights to the edge for Automated Action
 As part of the IoT composite journey, it refers to the below Journeys  
-1.	* [Statistical Change point detection - Overview](https://developer.ibm.com/code/journey/detect-change-points-in-iot-sensor-data/)  
-2.	* [Equipment failure Prediction using IoT Sensor data - Overview](https://github.com/IBM/iot-predictive-analytics)  
+1.	[Statistical Change point detection - Overview](https://developer.ibm.com/code/journey/detect-change-points-in-iot-sensor-data/)  
+2.	[Equipment failure Prediction using IoT Sensor data - Overview](https://github.com/IBM/iot-predictive-analytics)  
   
 # Offering Type  
 Emerging Tech  
