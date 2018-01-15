@@ -7,7 +7,7 @@ Edge communication using Predictive and Change Point models in Watson IoT and IB
 # Short Description  
 This IBM Code Pattern is a composite pattern that brings together the end to end flow of IoT Analytics systems.  
 
-It specifically focusse on 
+It specifically focusses on 
 1.	Sending Decisions based on Analytics insights to the edge for Automated Action
 As part of the IoT composite journey, it refers to the below Journeys  
 1.	[Statistical Change point detection - Overview](https://developer.ibm.com/code/journey/detect-change-points-in-iot-sensor-data/)  
