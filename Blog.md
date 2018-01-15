@@ -54,30 +54,18 @@ When you have completed this journey, you will understand how to
 # Flow
 ![png](doc/images/iea_arch_flow.png)  
 
-1.	Temperature Data is read from a sensor attached to an edge device, in our case CPU temperature  
-    sensor in Raspberry Pi  
+1.	Temperature Data is read from a sensor attached to an edge device, in our case CPU temperature sensor in Raspberry Pi  
 2.	.json files are imported to create 2 Node-RED flows in Raspberry Pi or the Edge layer  
-3.	Node-Red ``Emitter`` running on Raspberry Pi will collect the CPU temperature sensor data and dispatch it to  
-    IBM IoT service in Cloud. Node-RED ``Collector`` flows in Raspberry Pi will also receive commands for  
-	action from IoT platform in IBM Cloud and initiates action  
-4.	Node-RED flows running on IBM Internet of Things (IoT) platform in IBM Cloud will receive the data from  
-    Raspberry Pi and Analyzes the data to detect if any action needs to be taken at the edge  
+3.	Node-Red ``Emitter`` running on Raspberry Pi will collect the CPU temperature sensor data and dispatch it to IBM IoT service in Cloud. Node-RED ``Collector`` flows in Raspberry Pi will also receive commands for action from IoT platform in IBM Cloud and initiates action  
+4.	Node-RED flows running on IBM Internet of Things (IoT) platform in IBM Cloud will receive the data from Raspberry Pi and Analyzes the data to detect if any action needs to be taken at the edge  
 5.	.json files will be imported to create the Node-RED flows in the IBM Cloud – IoT service  
-6.	Node-RED flows running on IBM IoT platform will once again run the logic on the data and then  
-    translate it into a action and communicate the action to be taken back to the edge layer, Raspberry Pi  
-7.	Analytics logic to detecting the action to be taken at the Edge will be embedded in the Node-RED  
-    flow in IBM Cloud – IoT service  
+6.	Node-RED flows running on IBM IoT platform will once again run the logic on the data and then translate it into a action and communicate the action to be taken back to the edge layer, Raspberry Pi  
+7.	Analytics logic to detecting the action to be taken at the Edge will be embedded in the Node-RED flow in IBM Cloud – IoT service  
   
 # Included Components 
-* [IBM Cloud](https://console.bluemix.net/catalog/): IBM's innovative cloud computing platform or IBM Cloud (formerly Bluemix) combines   
-  platform as a service (PaaS) with infrastructure as a service (IaaS) and includes a rich catalog of  
-  cloud services that can be easily integrated with PaaS and IaaS to build business applications rapidly.  
-* [IBM Watson IoT Platform](https://internetofthings.ibmcloud.com/): IBM Watson™ IoT Platform for IBM Cloud gives you a versatile  
-  toolkit that includes gateway devices, device management, and powerful application access. By using  
-  Watson IoT Platform, you can collect connected device data and perform analytics on real-time data  
-  from your organization.  
-* [IBM Data Science Experience](https://www.ibm.com/bs-en/marketplace/data-science-experience): Analyze data using Python, Jupyter Notebook  
-  and RStudio in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.  
+* [IBM Cloud](https://console.bluemix.net/catalog/): IBM's innovative cloud computing platform or IBM Cloud (formerly Bluemix) combines platform as a service (PaaS) with infrastructure as a service (IaaS) and includes a rich catalog of cloud services that can be easily integrated with PaaS and IaaS to build business applications rapidly.  
+* [IBM Watson IoT Platform](https://internetofthings.ibmcloud.com/): IBM Watson™ IoT Platform for IBM Cloud gives you a versatile toolkit that includes gateway devices, device management, and powerful application access. By using Watson IoT Platform, you can collect connected device data and perform analytics on real-time data from your organization.  
+* [IBM Data Science Experience](https://www.ibm.com/bs-en/marketplace/data-science-experience): Analyze data using Python, Jupyter Notebook and RStudio in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.  
 
 # Featured Technologies
 
