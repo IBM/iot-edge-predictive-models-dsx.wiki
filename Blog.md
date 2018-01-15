@@ -48,7 +48,6 @@ When you have completed this journey, you will understand how to
 7. Rerun experiments by changing the configuration parameters
 
 # Flow
-![png](doc/images/iea_arch_flow.png)  
 
 1.	Temperature Data is read from a sensor attached to an edge device, in our case CPU temperature sensor in Raspberry Pi  
 2.	.json files are imported to create 2 Node-RED flows in Raspberry Pi or the Edge layer  
