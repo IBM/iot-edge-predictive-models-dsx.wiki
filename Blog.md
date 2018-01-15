@@ -17,13 +17,9 @@ As part of the IoT composite journey, it refers to the below Journeys
 Emerging Tech  
 
 # Introduction   
-Once an anomaly is detected in an IoT system or sub-system using Change point detection, a Failure prediction based on Predictive Analytics  
-models canb predict an upcoming failure condition in advance. Based on this detection, a proactive prescriptive action needs to be taken.  
-This proactive action in traditional applications are scheduled maintenance activities. In more advanced systems where a loopback is  
-possible to the edge with capability to initiate ations through the actuators connected to the edge, the Predictive action can be automated.  
+Once an anomaly is detected in an IoT system or sub-system using Change point detection, a Failure prediction based on Predictive Analytics models canb predict an upcoming failure condition in advance. Based on this detection, a proactive prescriptive action needs to be taken. This proactive action in traditional applications are scheduled maintenance activities. In more advanced systems where a loopback is possible to the edge with capability to initiate ations through the actuators connected to the edge, the Predictive action can be automated.  
 
-This journey in specific covers, **Detecting the need for any corrective action and then  
-communicating Decisions based on Analytics insights to the edge for Automated Action**  
+This journey in specific covers, **Detecting the need for any corrective action and then communicating Decisions based on Analytics insights to the edge for Automated Action**  
 
 # Author
 By [Krishna Prabu D](https://www.linkedin.com/in/krishna-prabu-3668725/)  
@@ -70,8 +66,7 @@ When you have completed this journey, you will understand how to
 # Featured Technologies
 
 * [Analytics](https://developer.ibm.com/code/technologies/analytics?cm=IBMCode-_--_-featured_technologies-_-analytics): Finding patterns in data to derive information.  
-* [Data Science](https://developer.ibm.com/code/technologies/data-science?cm=IBMCode-_--_-featured_technologies-_-data-science): Systems and scientific methods to analyze structured and unstructured data in  
-  order to extract knowledge and insights.  
+* [Data Science](https://developer.ibm.com/code/technologies/data-science?cm=IBMCode-_--_-featured_technologies-_-data-science): Systems and scientific methods to analyze structured and unstructured data in order to extract knowledge and insights.  
 
 # Blog  
 
