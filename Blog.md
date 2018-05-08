@@ -5,13 +5,8 @@ IoT Edge Analytics: Perform analysis with IoT elements
 Edge communication using Predictive and Change Point models in Watson IoT and IBM DSX (IoT)
 
 # Short Description  
-This IBM Code Pattern is a composite pattern that brings together the end to end flow of IoT Analytics systems.  
-
-It specifically focusses on 
-1.	Sending Decisions based on Analytics insights to the edge for Automated Action
-As part of the IoT composite journey, it refers to the below Journeys  
-1.	[Statistical Change point detection - Overview](https://developer.ibm.com/code/journey/detect-change-points-in-iot-sensor-data/)  
-2.	[Equipment failure Prediction using IoT Sensor data - Overview](https://github.com/IBM/iot-predictive-analytics)  
+Edge communication in IoT applied for Predictive Analytics and Change Point detection using  
+IBM Data Science and IBM Node Red services on Watson Data platform  
   
 # Offering Type  
 Emerging Tech  
